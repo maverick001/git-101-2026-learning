@@ -1,9 +1,19 @@
-﻿string[] attendees = 
+﻿string[] attendees =
 [
     "William Qu",
     "Angus Wong",
     "Ryan Chang",
-    "Ethan Burnet",
+    "Mandeep Gautam",
+    "Marko Puusaari",
+    "Miguel Pineda",
+    "Rasmus Kromann",
+    "Fabian Authen",
+    "Jonathan Fedje",
+    "Annie",
+    "Ila Cassagne",
+    "Chloe Flintoff",
+    "Zara Ho",
+    "Thai Minh",
     // Add your name above this line! (Do not delete this)
 ];
 
